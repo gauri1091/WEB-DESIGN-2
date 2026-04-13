@@ -1,0 +1,40 @@
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
+*.swp
+
+# --- Sensitive Information ---
+.env
+*.key
+*.pem
+credentials.json
+
+# --- Build Artifacts & Dependencies ---
+node_modules/
+dist/
+build/
+*.log
+./exp4/node_modules/# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
